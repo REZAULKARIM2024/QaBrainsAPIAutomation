@@ -97,7 +97,7 @@ Software QA Engineer | API & UI Automation | Manual Testing
 
 📄 Summary
 
-QaBrainsAPIAutomation is a real-world, industry-aligned API automation framework built using RestAssured. It showcases strong backend testing capabilities including request validation, response assertions, and scalable framework design.
+QaBrainsAPIAutomation is a real-world, industry-aligned API automation framework built using RestAssured. It showcases strong backend testing capabilities including request validation, response assertions, and scalable framework design.                                                                                                              
 
 This project demonstrates:
 
